@@ -1,0 +1,8 @@
+{
+  "title": "Simple Flappy Bird Clone",
+  "description": "A simple Flappy Bird clone built with React and Vite",
+  "language": "en",
+  "robots": {
+    "index": true
+  }
+}
